@@ -1,34 +1,31 @@
-# Open pull requests, 2026-11-29
+# Open pull requests, 2026-11-30
 
-19 open pull requests by @moezdil. Written every day by the daily-report workflow.
+17 open pull requests by @moezdil. Written every day by the daily-report workflow.
 
 ## Needs attention
 
 - [Project-HAMi/HAMi-WebUI#333](https://github.com/Project-HAMi/HAMi-WebUI/pull/333) feat: add an AMD provider (draft): conflicts, no activity for 52 days
 - [kagent-dev/kagent#3033](https://github.com/kagent-dev/kagent/pull/3033) fix(translator): honor Harness command and args for Codex and Claude: conflicts
-- [lfedgeai/SPEAR#102](https://github.com/lfedgeai/SPEAR/pull/102) ci: run checks on pull requests: conflicts
-- [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage: CI failing (1), no activity for 20 days
+- [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage: CI failing (1), no activity for 21 days
 
 ## All
 
 | Pull request | Title | Open | Behind | Conflicts | CI | Review | Last activity |
 |---|---|---|---|---|---|---|---|
-| [Project-HAMi/HAMi-WebUI#333](https://github.com/Project-HAMi/HAMi-WebUI/pull/333) | feat: add an AMD provider (draft) | 52d | 104 | yes | pending (1) | review required | 52d ago |
-| [Project-HAMi/HAMi#3489](https://github.com/Project-HAMi/HAMi/pull/3489) | feat(googletpu): add Google TPU device backend (draft) | 10d | 55 | no | pending (1) | review required | 1d ago |
-| [Project-HAMi/HAMi#3525](https://github.com/Project-HAMi/HAMi/pull/3525) | feat(amd): let a memory slice share the CUs of its GPU | 5d | 36 | no | pending (1) | review required | 3d ago |
-| [Project-HAMi/amd-device-plugin#281](https://github.com/Project-HAMi/amd-device-plugin/pull/281) | feat(plugin): skip HSA_CU_MASK for a memory slice the scheduler gives no cores | 5d | 0 | no | pending (1) | review required | 4d ago |
-| [Project-HAMi/gpu-descheduler#67](https://github.com/Project-HAMi/gpu-descheduler/pull/67) | chart: issue the webhook certificate in the descheduler | 2d | 0 | no | pending (1) | review required | 2d ago |
-| [agent-substrate/substrate#3882](https://github.com/agent-substrate/substrate/pull/3882) | MicroVM restores keep sparse files sparse | 12d | 0 | no | passing (9) | review required | 0d ago |
+| [Project-HAMi/HAMi-WebUI#333](https://github.com/Project-HAMi/HAMi-WebUI/pull/333) | feat: add an AMD provider (draft) | 52d | 106 | yes | pending (1) | review required | 52d ago |
+| [Project-HAMi/HAMi#3489](https://github.com/Project-HAMi/HAMi/pull/3489) | feat(googletpu): add Google TPU device backend (draft) | 11d | 56 | no | pending (1) | review required | 1d ago |
+| [Project-HAMi/HAMi#3525](https://github.com/Project-HAMi/HAMi/pull/3525) | feat(amd): let a memory slice share the CUs of its GPU | 5d | 37 | no | pending (1) | review required | 3d ago |
+| [Project-HAMi/amd-device-plugin#281](https://github.com/Project-HAMi/amd-device-plugin/pull/281) | feat(plugin): skip HSA_CU_MASK for a memory slice the scheduler gives no cores | 5d | 0 | no | pending (1) | review required | 5d ago |
+| [Project-HAMi/gpu-descheduler#67](https://github.com/Project-HAMi/gpu-descheduler/pull/67) | chart: issue the webhook certificate in the descheduler | 2d | 0 | no | pending (1) | review required | 0d ago |
+| [agent-substrate/substrate#3882](https://github.com/agent-substrate/substrate/pull/3882) | MicroVM restores keep sparse files sparse | 13d | 0 | no | passing (9) | review required | 0d ago |
 | [agent-substrate/substrate#3915](https://github.com/agent-substrate/substrate/pull/3915) | atelet: return Unavailable when Run or Restore fails to reset actor dirs | 12d | 0 | no | passing (9) | review required | 0d ago |
-| [google/mantis#66](https://github.com/google/mantis/pull/66) | fix: quote paths in read-only sqlite uris | 0d | 0 | no | pending (1) | approved | 0d ago |
-| [google/mantis#67](https://github.com/google/mantis/pull/67) | fix(advise): list only verified patches as prior verified | 0d | 6 | ? | passing (6) | review required | 0d ago |
-| [kagent-dev/kagent#3033](https://github.com/kagent-dev/kagent/pull/3033) | fix(translator): honor Harness command and args for Codex and Claude | 58d | 20 | yes | passing (33) | review required | 12d ago |
-| [kagent-dev/kagent#3702](https://github.com/kagent-dev/kagent/pull/3702) | fix(adk): send Ollama options with the types the server expects | 12d | 20 | no | passing (4) | review required | 12d ago |
-| [kagent-dev/kagent#3704](https://github.com/kagent-dev/kagent/pull/3704) | fix(adk): stop putting the system prompt on the pod agent card | 12d | 20 | no | passing (5) | review required | 12d ago |
+| [kagent-dev/kagent#3033](https://github.com/kagent-dev/kagent/pull/3033) | fix(translator): honor Harness command and args for Codex and Claude | 58d | 20 | yes | passing (33) | review required | 13d ago |
+| [kagent-dev/kagent#3702](https://github.com/kagent-dev/kagent/pull/3702) | fix(adk): send Ollama options with the types the server expects | 13d | 20 | no | passing (4) | review required | 13d ago |
+| [kagent-dev/kagent#3704](https://github.com/kagent-dev/kagent/pull/3704) | fix(adk): stop putting the system prompt on the pod agent card | 13d | 20 | no | passing (5) | review required | 13d ago |
 | [kagent-dev/kagent#3706](https://github.com/kagent-dev/kagent/pull/3706) | fix(adk): send non-streaming Anthropic requests with large max_tokens | 12d | 18 | no | passing (5) | review required | 12d ago |
 | [kagent-dev/kagent#3725](https://github.com/kagent-dev/kagent/pull/3725) | fix(ui): keep every line of KAGENT_UI_EXTENSION_* values | 11d | 17 | no | passing (5) | review required | 11d ago |
-| [lfedgeai/SPEAR#102](https://github.com/lfedgeai/SPEAR/pull/102) | ci: run checks on pull requests | 29d | 1 | yes | passing (4) | - | 6d ago |
-| [lfedgeai/SPEAR#98](https://github.com/lfedgeai/SPEAR/pull/98) | chore: clean up legacy leftovers, dead code and deprecated CI actions | 34d | 0 | ? | none | - | 0d ago |
-| [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) | Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage | 20d | 0 | no | failing (1) | - | 20d ago |
-| [vllm-project/vllm-omni#10540](https://github.com/vllm-project/vllm-omni/pull/10540) | [Bugfix] Validate profile_prefix like vLLM 0.33 | 12d | 1 | no | passing (8) | review required | 0d ago |
-| [vllm-project/vllm-omni#9594](https://github.com/vllm-project/vllm-omni/pull/9594) | [Model] Replace deprecated torch sdp_kernel in CovoAudio token2wav | 31d | 1 | ? | passing (8) | review required | 0d ago |
+| [lfedgeai/SPEAR#102](https://github.com/lfedgeai/SPEAR/pull/102) | ci: run checks on pull requests | 30d | 2 | ? | passing (4) | - | 7d ago |
+| [lfedgeai/SPEAR#98](https://github.com/lfedgeai/SPEAR/pull/98) | chore: clean up legacy leftovers, dead code and deprecated CI actions | 35d | 1 | ? | none | - | 0d ago |
+| [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) | Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage | 21d | 0 | no | failing (1) | - | 21d ago |
+| [vllm-project/vllm-omni#10540](https://github.com/vllm-project/vllm-omni/pull/10540) | [Bugfix] Validate profile_prefix like vLLM 0.33 | 12d | 10 | no | passing (8) | review required | 0d ago |
+| [vllm-project/vllm-omni#9594](https://github.com/vllm-project/vllm-omni/pull/9594) | [Model] Replace deprecated torch sdp_kernel in CovoAudio token2wav | 31d | 0 | no | pending (4) | review required | 0d ago |
