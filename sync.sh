@@ -14,7 +14,7 @@ DRY_RUN=${DRY_RUN:-false}
 AGENT_TIMEOUT=${AGENT_TIMEOUT:-45m}
 # A pull request that is behind is merged with its base branch only when it
 # has conflicts or its repository requires an up to date branch. Once a week,
-# in the first run on Sunday (Europe/Berlin), every pull request that is
+# in the first run on Monday (Europe/Berlin), every pull request that is
 # behind is merged, so none drifts far behind. WEEKLY_REFRESH=true forces it.
 WEEKLY_REFRESH=${WEEKLY_REFRESH:-false}
 ROOT=$(pwd)
@@ -27,7 +27,7 @@ SUMMARY=${GITHUB_STEP_SUMMARY:-/dev/null}
 mkdir -p "$WORK" "$(dirname "$STATE")"
 touch "$STATE" "$WEEKLY_STATE"
 TODAY=$(TZ=Europe/Berlin date +%F)
-if [ "$(TZ=Europe/Berlin date +%u)" = 7 ] && ! grep -qxF "$TODAY" "$WEEKLY_STATE"; then
+if [ "$(TZ=Europe/Berlin date +%u)" = 1 ] && ! grep -qxF "$TODAY" "$WEEKLY_STATE"; then
   WEEKLY_REFRESH=true
 fi
 : > "$PROBLEMS"
@@ -264,6 +264,6 @@ urls=$(gh search prs --author "$PR_AUTHOR" --state open --limit 200 --json url -
 for url in $urls; do
   (sync_pr "$url")
 done
-if [ "$DRY_RUN" != true ] && [ "$WEEKLY_REFRESH" = true ] && [ "$(TZ=Europe/Berlin date +%u)" = 7 ]; then
+if [ "$DRY_RUN" != true ] && [ "$WEEKLY_REFRESH" = true ] && [ "$(TZ=Europe/Berlin date +%u)" = 1 ]; then
   echo "$TODAY" >> "$WEEKLY_STATE"
 fi

@@ -7,6 +7,9 @@ on:
     # step below runs only the line that matches the current Berlin offset.
     - cron: "7 15,17,19 * * *"
     - cron: "7 14,16,18 * * *"
+    # 10:00 on Monday in Europe/Berlin, the weekly refresh (see sync.sh).
+    - cron: "7 9 * * 1"
+    - cron: "7 8 * * 1"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -42,6 +45,7 @@ jobs:
           if [ -n "$SCHEDULE" ]; then
             case "$offset|$SCHEDULE" in
               "+0100|7 15,17,19 * * *" | "+0200|7 14,16,18 * * *") run=true ;;
+              "+0100|7 9 * * 1" | "+0200|7 8 * * 1") run=true ;;
               *) run=false ;;
             esac
           fi
