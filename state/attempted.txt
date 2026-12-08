@@ -5,3 +5,4 @@ google/mantis#73@1e1f38c9a7fea17e590522a546d06e16d50dd876
 vllm-project/vllm-omni#9594@3af34f3cdece41dd4bb2880d85ac60f61cbf70a1
 agent-substrate/substrate#3882@3cea4c4c5ac28e83cfddb288eaa62677958391db
 kagent-dev/kagent#3033@d5c6fc2a4d0592c0b91e550cd9a5a7a01789fab8
+vllm-project/vllm-omni#9594@6c93ee0df3af2c02542871629aca24df4d6e7f3a
