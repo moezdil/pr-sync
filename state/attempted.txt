@@ -8,3 +8,4 @@ kagent-dev/kagent#3033@d5c6fc2a4d0592c0b91e550cd9a5a7a01789fab8
 vllm-project/vllm-omni#9594@6c93ee0df3af2c02542871629aca24df4d6e7f3a
 vllm-project/vllm-omni#9594@c01027e34483300fcdf0ea8c732eb940f8db35eb
 Project-HAMi/HAMi#3672@d83fd6ccb980c7260a6f3eacf6e3a4a599bfde81
+agent-substrate/substrate#3882@3b5c271ef8eea10a959f0df5db0d0e9e2cc70848
