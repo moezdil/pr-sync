@@ -10,3 +10,4 @@ vllm-project/vllm-omni#9594@c01027e34483300fcdf0ea8c732eb940f8db35eb
 Project-HAMi/HAMi#3672@d83fd6ccb980c7260a6f3eacf6e3a4a599bfde81
 agent-substrate/substrate#3882@3b5c271ef8eea10a959f0df5db0d0e9e2cc70848
 Project-HAMi/HAMi#3672@85ca079b5b8dbc968d88b68674d77cd20f2f8661
+Project-HAMi/HAMi#3672@caa4a670c84cdcea20cd29078d309f499c16c695
