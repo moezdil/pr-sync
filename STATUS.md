@@ -14,7 +14,7 @@
 - [google/mantis#140](https://github.com/google/mantis/pull/140) fix(sandbox): match a sink written with parens or a file prefix to its crash frame: changes requested
 - [google/mantis#146](https://github.com/google/mantis/pull/146) fix(gvisor): listing a missing directory is a file not found error: changes requested
 - [google/mantis#150](https://github.com/google/mantis/pull/150) fix(gate): a rename or deletion only matches findings at the exact old path: changes requested
-- [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage: CI failing (1), no activity for 31 days
+- [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage: CI failing (1), no activity for 32 days
 
 ## All
 
@@ -32,7 +32,7 @@
 | [NVIDIA/knavigator#336](https://github.com/NVIDIA/knavigator/pull/336) | fix(results): count preemption events in interim summaries | 2d | 0 | no | passing (1) | approved | 1d ago |
 | [NVIDIA/knavigator#337](https://github.com/NVIDIA/knavigator/pull/337) | fix(utils): read a relative certificate-authority from the kubeconfig's directory | 2d | 0 | no | passing (1) | approved | 1d ago |
 | [NVIDIA/knavigator#338](https://github.com/NVIDIA/knavigator/pull/338) | fix(engine): reject a template document that renders no object | 2d | 0 | no | passing (1) | approved | 1d ago |
-| [NVIDIA/knavigator#340](https://github.com/NVIDIA/knavigator/pull/340) | fix(results): drop stale summary gauges between pushes | 1d | 0 | no | passing (1) | approved | 1d ago |
+| [NVIDIA/knavigator#340](https://github.com/NVIDIA/knavigator/pull/340) | fix(results): drop stale summary gauges between pushes | 2d | 0 | no | passing (1) | approved | 1d ago |
 | [NVIDIA/knavigator#341](https://github.com/NVIDIA/knavigator/pull/341) | fix(benchmarks): match NonIndexed jobset pods in the combo workflows | 1d | 0 | no | passing (1) | approved | 1d ago |
 | [NVIDIA/knavigator#342](https://github.com/NVIDIA/knavigator/pull/342) | docs(volcano): the example workflow needs the normal-priority class | 1d | 0 | no | passing (1) | approved | 1d ago |
 | [NVIDIA/knavigator#344](https://github.com/NVIDIA/knavigator/pull/344) | fix(engine): check node labels of finished pods in CheckPod | 1d | 0 | no | passing (1) | approved | 0d ago |
@@ -66,6 +66,6 @@
 | [google/mantis#159](https://github.com/google/mantis/pull/159) | fix(main): drop planner targets under an excluded path | 1d | 0 | no | passing (6) | review required | 1d ago |
 | [google/mantis#160](https://github.com/google/mantis/pull/160) | fix(database): match a campaign's scope by exact case | 1d | 0 | no | passing (6) | review required | 1d ago |
 | [google/mantis#162](https://github.com/google/mantis/pull/162) | fix(configure): check-clean also refuses a real top-level project | 0d | 0 | no | passing (6) | review required | 0d ago |
-| [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) | Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage | 31d | 0 | no | failing (1) | - | 31d ago |
-| [vllm-project/vllm-omni#10540](https://github.com/vllm-project/vllm-omni/pull/10540) | [Bugfix] Validate profile_prefix like vLLM 0.33 | 23d | 73 | ? | passing (7) | review required | 2d ago |
-| [vllm-project/vllm-omni#9594](https://github.com/vllm-project/vllm-omni/pull/9594) | [Model] Replace deprecated torch sdp_kernel in CovoAudio token2wav | 42d | 1 | ? | passing (7) | review required | 0d ago |
+| [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) | Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage | 32d | 0 | no | failing (1) | - | 32d ago |
+| [vllm-project/vllm-omni#10540](https://github.com/vllm-project/vllm-omni/pull/10540) | [Bugfix] Validate profile_prefix like vLLM 0.33 | 23d | 84 | ? | passing (7) | review required | 2d ago |
+| [vllm-project/vllm-omni#9594](https://github.com/vllm-project/vllm-omni/pull/9594) | [Model] Replace deprecated torch sdp_kernel in CovoAudio token2wav | 42d | 1 | no | passing (7) | review required | 0d ago |
