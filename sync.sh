@@ -17,6 +17,9 @@ AGENT_TIMEOUT=${AGENT_TIMEOUT:-45m}
 # in the first run on Monday (Europe/Berlin), every pull request that is
 # behind is merged, so none drifts far behind. WEEKLY_REFRESH=true forces it.
 WEEKLY_REFRESH=${WEEKLY_REFRESH:-false}
+# CONFLICTS_ONLY is a regex of base repositories where every push waits for a
+# new CI approval. A pull request there is merged only when it has conflicts.
+CONFLICTS_ONLY=${CONFLICTS_ONLY:-^NVIDIA/knavigator$}
 ROOT=$(pwd)
 WORK=${RUNNER_TEMP:-/tmp}/pr-sync-work
 STATE=$ROOT/state/attempted.txt
@@ -157,11 +160,13 @@ sync_pr() {
       conflicted=true
       reasons+=("conflicts")
     fi
-    if [ "$merge_state" = BEHIND ]; then
-      reasons+=("the base branch requires an up to date branch")
-    fi
-    if [ "$WEEKLY_REFRESH" = true ]; then
-      reasons+=("weekly refresh")
+    if ! [[ $base_slug =~ $CONFLICTS_ONLY ]]; then
+      if [ "$merge_state" = BEHIND ]; then
+        reasons+=("the base branch requires an up to date branch")
+      fi
+      if [ "$WEEKLY_REFRESH" = true ]; then
+        reasons+=("weekly refresh")
+      fi
     fi
     oldest=$(git log --reverse --format=%ct "HEAD..upstream/$BASE_REF" | head -1)
     days=$(( ($(date +%s) - oldest) / 86400 ))
