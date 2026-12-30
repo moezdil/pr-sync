@@ -1,13 +1,26 @@
-# Open pull requests, 2026-12-29
+# Open pull requests, 2026-12-30
 
-50 open pull requests by @moezdil. Written every day by the daily-report workflow.
+41 open pull requests by @moezdil. Written every day by the daily-report workflow.
 
 ## Needs attention
 
 - [NVIDIA/knavigator#353](https://github.com/NVIDIA/knavigator/pull/353) fix(results): do not count replacement pods as extra job pods: changes requested
-- [Project-HAMi/HAMi-WebUI#333](https://github.com/Project-HAMi/HAMi-WebUI/pull/333) feat: add an AMD provider (draft): conflicts, no activity for 82 days
+- [Project-HAMi/HAMi-WebUI#333](https://github.com/Project-HAMi/HAMi-WebUI/pull/333) feat: add an AMD provider (draft): no activity for 82 days
 - [dsx-ai-factory/topograph#726](https://github.com/dsx-ai-factory/topograph/pull/726) fix(translate): split direct nodes off switches that also have child switches: changes requested
-- [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage: CI failing (1), no activity for 50 days
+- [google/mantis#219](https://github.com/google/mantis/pull/219) fix(config): apply the budget from workflow.local.json: changes requested
+- [google/mantis#222](https://github.com/google/mantis/pull/222) fix(pr_scan): redact credentials in annotations: changes requested
+- [google/mantis#223](https://github.com/google/mantis/pull/223) fix(llm-gateway): redact a private key cut before its end line: changes requested
+- [google/mantis#224](https://github.com/google/mantis/pull/224) fix(cost): keep newer content when backfilling an older campaign: changes requested
+- [google/mantis#226](https://github.com/google/mantis/pull/226) fix(patch): apply every section of a file and keep crlf in the python fallback: changes requested
+- [google/mantis#228](https://github.com/google/mantis/pull/228) fix(tools): report the exit code, timeout and stderr of a custom tool: changes requested
+- [google/mantis#232](https://github.com/google/mantis/pull/232) fix(patch): report the first error when the retry fails too: changes requested
+- [google/mantis#233](https://github.com/google/mantis/pull/233) fix(evolve): keep targets with the same directory name apart: changes requested
+- [google/mantis#234](https://github.com/google/mantis/pull/234) fix(mcp): check files a diff lists without hunks: changes requested
+- [google/mantis#235](https://github.com/google/mantis/pull/235) fix(knowledge): export paths relative to the repo for a sub-directory scan: changes requested
+- [google/mantis#237](https://github.com/google/mantis/pull/237) fix(pr_scan): move known findings with a renamed file in the knowledge refresh: changes requested
+- [google/mantis#238](https://github.com/google/mantis/pull/238) fix(knowledge): import both findings that share a signature: changes requested
+- [google/mantis#239](https://github.com/google/mantis/pull/239) fix(database): keep two distant defects of one class apart: changes requested
+- [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage: CI failing (1), no activity for 51 days
 
 ## All
 
@@ -15,7 +28,7 @@
 |---|---|---|---|---|---|---|---|
 | [NVIDIA/knavigator#330](https://github.com/NVIDIA/knavigator/pull/330) | fix(server): run one workflow at a time | 21d | 0 | no | passing (1) | approved | 3d ago |
 | [NVIDIA/knavigator#349](https://github.com/NVIDIA/knavigator/pull/349) | fix(scripts): run the gang-scheduling and scaling benchmarks from any directory | 19d | 0 | no | passing (1) | approved | 3d ago |
-| [NVIDIA/knavigator#353](https://github.com/NVIDIA/knavigator/pull/353) | fix(results): do not count replacement pods as extra job pods | 17d | 0 | no | passing (1) | changes requested | 0d ago |
+| [NVIDIA/knavigator#353](https://github.com/NVIDIA/knavigator/pull/353) | fix(results): do not count replacement pods as extra job pods | 18d | 0 | no | passing (1) | changes requested | 0d ago |
 | [NVIDIA/knavigator#364](https://github.com/NVIDIA/knavigator/pull/364) | fix(scripts): keep the YuniKorn admission controller off KWOK nodes | 11d | 0 | no | passing (1) | review required | 3d ago |
 | [NVIDIA/knavigator#365](https://github.com/NVIDIA/knavigator/pull/365) | docs: let the examples and benchmarks run again on the same cluster | 11d | 0 | no | passing (1) | review required | 3d ago |
 | [NVIDIA/knavigator#366](https://github.com/NVIDIA/knavigator/pull/366) | fix(scripts): make topology-model/run-kueue.sh honor -kubeconfig and -kubectx | 11d | 0 | no | passing (1) | review required | 3d ago |
@@ -34,32 +47,23 @@
 | [NVIDIA/knavigator#381](https://github.com/NVIDIA/knavigator/pull/381) | fix(config): name the workflow file in parse and validation errors | 1d | 0 | no | passing (1) | review required | 1d ago |
 | [NVIDIA/knavigator#382](https://github.com/NVIDIA/knavigator/pull/382) | fix(scripts): honor a relative -kubeconfig in topology-shapes/run-kueue.sh | 1d | 0 | no | passing (1) | review required | 1d ago |
 | [NVIDIA/knavigator#383](https://github.com/NVIDIA/knavigator/pull/383) | fix(engine): keep labels and annotations when Configure updates a config map | 1d | 0 | no | passing (1) | review required | 1d ago |
-| [Project-HAMi/HAMi-WebUI#333](https://github.com/Project-HAMi/HAMi-WebUI/pull/333) | feat: add an AMD provider (draft) | 82d | 158 | yes | pending (1) | review required | 82d ago |
-| [agent-substrate/substrate#3882](https://github.com/agent-substrate/substrate/pull/3882) | MicroVM restores keep sparse files sparse | 42d | 0 | no | passing (12) | review required | 1d ago |
+| [Project-HAMi/HAMi-WebUI#333](https://github.com/Project-HAMi/HAMi-WebUI/pull/333) | feat: add an AMD provider (draft) | 82d | 159 | ? | pending (1) | review required | 82d ago |
+| [agent-substrate/substrate#3882](https://github.com/agent-substrate/substrate/pull/3882) | MicroVM restores keep sparse files sparse | 43d | 0 | no | passing (12) | review required | 1d ago |
 | [agent-substrate/substrate#3915](https://github.com/agent-substrate/substrate/pull/3915) | atelet: return Unavailable when Run or Restore fails to reset actor dirs | 42d | 0 | no | passing (12) | review required | 1d ago |
-| [dsx-ai-factory/topograph#726](https://github.com/dsx-ai-factory/topograph/pull/726) | fix(translate): split direct nodes off switches that also have child switches | 25d | 0 | no | passing (6) | changes requested | 0d ago |
-| [google/mantis#218](https://github.com/google/mantis/pull/218) | fix(graph): keep a context handoff inside its own pass | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#219](https://github.com/google/mantis/pull/219) | fix(config): apply the budget from workflow.local.json | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#220](https://github.com/google/mantis/pull/220) | fix(budget): keep the campaign limits in the resume command | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#221](https://github.com/google/mantis/pull/221) | fix(main): let the other passes run after a campaign guard | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#222](https://github.com/google/mantis/pull/222) | fix(pr_scan): redact credentials in annotations | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#223](https://github.com/google/mantis/pull/223) | fix(llm-gateway): redact a private key cut before its end line | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#224](https://github.com/google/mantis/pull/224) | fix(cost): keep newer content when backfilling an older campaign | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#225](https://github.com/google/mantis/pull/225) | fix(configure): do not overwrite a local config that does not parse | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#226](https://github.com/google/mantis/pull/226) | fix(patch): apply every section of a file and keep crlf in the python fallback | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#227](https://github.com/google/mantis/pull/227) | fix(planner): leave a trimmed path free for a later group | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#228](https://github.com/google/mantis/pull/228) | fix(tools): report the exit code, timeout and stderr of a custom tool | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#229](https://github.com/google/mantis/pull/229) | fix(launch): keep the configured cache discount with an objective | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#230](https://github.com/google/mantis/pull/230) | fix(mcp): do not list every finding for a refused path | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#231](https://github.com/google/mantis/pull/231) | fix(survey): leave excluded files out of the depth and objective surveys | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#232](https://github.com/google/mantis/pull/232) | fix(patch): report the first error when the retry fails too | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#233](https://github.com/google/mantis/pull/233) | fix(evolve): keep targets with the same directory name apart | 1d | 0 | no | passing (6) | review required | 1d ago |
-| [google/mantis#234](https://github.com/google/mantis/pull/234) | fix(mcp): check files a diff lists without hunks | 0d | 0 | no | passing (6) | review required | 0d ago |
-| [google/mantis#235](https://github.com/google/mantis/pull/235) | fix(knowledge): export paths relative to the repo for a sub-directory scan | 0d | 0 | no | passing (6) | review required | 0d ago |
-| [google/mantis#236](https://github.com/google/mantis/pull/236) | fix(pr_scan): do not count a rename to an ignored path as unscanned | 0d | 0 | no | passing (6) | review required | 0d ago |
-| [google/mantis#237](https://github.com/google/mantis/pull/237) | fix(pr_scan): move known findings with a renamed file in the knowledge refresh | 0d | 0 | no | passing (6) | review required | 0d ago |
-| [google/mantis#238](https://github.com/google/mantis/pull/238) | fix(knowledge): import both findings that share a signature | 0d | 0 | no | passing (6) | review required | 0d ago |
-| [google/mantis#239](https://github.com/google/mantis/pull/239) | fix(database): keep two distant defects of one class apart | 0d | 0 | no | passing (6) | review required | 0d ago |
-| [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) | Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage | 50d | 0 | no | failing (1) | - | 50d ago |
-| [vllm-project/vllm-omni#10540](https://github.com/vllm-project/vllm-omni/pull/10540) | [Bugfix] Validate profile_prefix like vLLM 0.33 | 42d | 41 | ? | passing (7) | review required | 0d ago |
-| [vllm-project/vllm-omni#9594](https://github.com/vllm-project/vllm-omni/pull/9594) | [Model] Replace deprecated torch sdp_kernel in CovoAudio token2wav | 60d | 41 | ? | passing (7) | review required | 0d ago |
+| [dsx-ai-factory/topograph#726](https://github.com/dsx-ai-factory/topograph/pull/726) | fix(translate): split direct nodes off switches that also have child switches | 26d | 0 | no | passing (6) | changes requested | 0d ago |
+| [google/mantis#219](https://github.com/google/mantis/pull/219) | fix(config): apply the budget from workflow.local.json | 1d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#222](https://github.com/google/mantis/pull/222) | fix(pr_scan): redact credentials in annotations | 1d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#223](https://github.com/google/mantis/pull/223) | fix(llm-gateway): redact a private key cut before its end line | 1d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#224](https://github.com/google/mantis/pull/224) | fix(cost): keep newer content when backfilling an older campaign | 1d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#226](https://github.com/google/mantis/pull/226) | fix(patch): apply every section of a file and keep crlf in the python fallback | 1d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#228](https://github.com/google/mantis/pull/228) | fix(tools): report the exit code, timeout and stderr of a custom tool | 1d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#232](https://github.com/google/mantis/pull/232) | fix(patch): report the first error when the retry fails too | 1d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#233](https://github.com/google/mantis/pull/233) | fix(evolve): keep targets with the same directory name apart | 1d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#234](https://github.com/google/mantis/pull/234) | fix(mcp): check files a diff lists without hunks | 0d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#235](https://github.com/google/mantis/pull/235) | fix(knowledge): export paths relative to the repo for a sub-directory scan | 0d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#237](https://github.com/google/mantis/pull/237) | fix(pr_scan): move known findings with a renamed file in the knowledge refresh | 0d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#238](https://github.com/google/mantis/pull/238) | fix(knowledge): import both findings that share a signature | 0d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [google/mantis#239](https://github.com/google/mantis/pull/239) | fix(database): keep two distant defects of one class apart | 0d | 15 | ? | passing (6) | changes requested | 0d ago |
+| [moezdil/siltide#191](https://github.com/moezdil/siltide/pull/191) | Restrict downloads to HTTPS and bound the DaemonSet's ephemeral storage | 51d | 0 | no | failing (1) | - | 51d ago |
+| [vllm-project/vllm-omni#10540](https://github.com/vllm-project/vllm-omni/pull/10540) | [Bugfix] Validate profile_prefix like vLLM 0.33 | 42d | 63 | no | passing (7) | review required | 1d ago |
+| [vllm-project/vllm-omni#9594](https://github.com/vllm-project/vllm-omni/pull/9594) | [Model] Replace deprecated torch sdp_kernel in CovoAudio token2wav | 61d | 63 | no | passing (7) | review required | 1d ago |
